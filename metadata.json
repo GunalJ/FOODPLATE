@@ -1,0 +1,6 @@
+{
+  "name": "FOODPLATE",
+  "description": "FOODPLATE — Your Cravings, Delivered Fresh. Full-stack food delivery platform with real-time order tracking, multi-role dashboards, and transactional email alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
